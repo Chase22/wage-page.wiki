@@ -1,6 +1,7 @@
 # Data Model
 
 ## Relation
+![](https://github.com/Chase22/wage-page/blob/main/images/relations.png)
 
 ## User
 One User on the Website. Represents one Person
